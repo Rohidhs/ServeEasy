@@ -202,4 +202,5 @@ Sets the ticket status to `Cancelled`.
 
 ## License
 
-Add a license of your choice (for example MIT) before publishing.
+
+MIT — see [LICENSE](LICENSE).
